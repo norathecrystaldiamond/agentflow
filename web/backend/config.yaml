@@ -1,0 +1,12 @@
+crawl:
+  cron_hour: 8
+  cron_minute: 0
+server:
+  session_secret_env: PODCAST_STUDIO_SECRET
+gateway:
+  # OpenAI 兼容网关（PRD F2 垂类匹配）。base_url/model 留空时读环境变量：
+  # PODCAST_GATEWAY_ENDPOINT / PODCAST_GATEWAY_MODEL；key 只走环境变量 PODCAST_GATEWAY_KEY（不入仓）。
+  base_url: ""
+  model: ""
+  key_env: PODCAST_GATEWAY_KEY
+  timeout_seconds: 30

@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pyyaml
+requests
+bcrypt
+apscheduler
+itsdangerous
+python-dotenv
+pytest
+httpx
