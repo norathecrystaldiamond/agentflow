@@ -9,6 +9,9 @@ agent-memory/
 worktrees/
 .dolt/
 *.db
+*.sqlite3
+web/backend/data/
+*.zip
 web/frontend/dist/
 .venv/
 .pytest_cache/
